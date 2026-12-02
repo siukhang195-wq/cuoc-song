@@ -1,0 +1,20 @@
+python
+import random
+
+# Máy tính tự chọn ngẫu nhiên 1 con số từ 1 đến 20
+so_bi_mat = random.randint(1, 20)
+so_lan_doan = 0
+
+print("=== TRO CHOI DOAN SO BI MAT (1 - 20) ===")
+
+while True:
+    du_doan = int(input("Moi ban doan mot so: "))
+    so_lan_doan = so_lan_doan + 1
+    
+    if du_doan < so_bi_mat:
+        print("So ban doan NHO hon so bi mat. Thu lai nhe!")
+    elif du_doan > so_bi_mat:
+        print("So ban doan LON hon so bi mat. Thu lai nhe!")
+    else:
+        print(f"CHUC MUNG! Ban da doan trung so {so_bi_mat} sau {so_lan_doan} lan thu.")
+        break
